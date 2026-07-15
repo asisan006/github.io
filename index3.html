@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Моя крутая страница</title>
+    
+    <!-- Подключаем красивый шрифт из интернета -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Стили для всей страницы */
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        
+        /* Стиль для заголовка */
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4em;
+            background: linear-gradient(to right, #f7971e, #ffd200);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        
+        /* Стиль для подзаголовка */
+        p {
+            font-size: 1.3em;
+            font-weight: 300;
+            color: #c4b5fd;
+            letter-spacing: 1px;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            padding-bottom: 20px;
+        }
+        
+        /* Эффект свечения при наведении на заголовок */
+        h1:hover {
+            transform: scale(1.05);
+            transition: 0.3s ease;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <h1>Привет, мир!</h1>
+        <p>Я сделала это сама ✨</p>
+    </div>
+
+</body>
+</html>
